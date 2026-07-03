@@ -47,8 +47,6 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-5 h-20 flex items-center justify-between">
         {/* Logo */}
         <Link to="/" className="flex items-center gap-2">
-          <span className="text-3xl">🎬</span>
-
           <h1 className="text-2xl font-extrabold">
             <span className="text-white">Cine</span>
             <span className="text-red-500">Track</span>
