@@ -7,6 +7,7 @@ import MainLayout from './layout/MainLayout';
 import HomePage from './pages/homepage/HomePage'
 import MovieSection from './components/shared/movieSection/MovieSection';
 import AboutPage from './pages/aboutpage/AboutPage';
+import AddMoviePage from './components/shared/AddMoviePage';
 
 const router = createBrowserRouter([
   {
@@ -24,6 +25,10 @@ const router = createBrowserRouter([
       {
         path: '/about',
         element: <AboutPage></AboutPage>
+      },
+      {
+        path: '/add-movie',
+        element: <AddMoviePage></AddMoviePage>
       }
     ]
   },
